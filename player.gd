@@ -44,10 +44,6 @@ func start(pos):
 	show()
 	$CollisionShape2D.disabled = false
 
-func _on_hit() -> void:
-	pass # Replace with function body.
-
-
 func _on_body_entered(body: Node2D) -> void:
 	hide()
 	hit.emit()
